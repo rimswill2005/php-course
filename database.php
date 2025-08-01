@@ -6,7 +6,8 @@
     $db_pass = "";
     $db_name = "bussinessdb";
 
-    $conn = "";
+    $GLOBALS['conn'] = "";
+
 
 
     try {

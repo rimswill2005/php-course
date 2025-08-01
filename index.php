@@ -53,6 +53,8 @@
          try {
             mysqli_query($conn, $sql);
             echo "You are now Register!";
+
+            //hello world mate
          
          }
 
